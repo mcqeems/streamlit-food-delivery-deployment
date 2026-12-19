@@ -1,0 +1,159 @@
+{
+  "audit": {
+    "total_rows": 11399,
+    "valid_rows": 10291,
+    "rejected_rows": 1108,
+    "missing_rows": 1108,
+    "anomaly_rows": 19,
+    "missing_by_col": {
+      "Delivery_person_Age": 491,
+      "Delivery_person_Ratings": 507,
+      "multiple_deliveries": 238,
+      "Vehicle_condition": 0,
+      "Weatherconditions": 158,
+      "Road_traffic_density": 154,
+      "Type_of_order": 0,
+      "Type_of_vehicle": 0,
+      "Festival": 65,
+      "City": 324
+    },
+    "missing_rate_pct": 9.72,
+    "unseen_values": {
+      "Vehicle_condition": {
+        "3": 127
+      },
+      "Type_of_vehicle": {
+        "bicycle": 23
+      }
+    },
+    "unseen_row_count": 0
+  },
+  "scored_rows": 10291,
+  "predicted_late": 2947,
+  "predicted_late_pct": 28.64,
+  "predicted_on_time": 7344,
+  "predicted_on_time_pct": 71.36,
+  "risk_counts": {
+    "Rendah": 7072,
+    "Sedang": 927,
+    "Tinggi": 2292
+  },
+  "late_rate_by_traffic_pct": {
+    "High": 27.22,
+    "Jam": 54.48,
+    "Low": 6.1,
+    "Medium": 27.34
+  },
+  "late_rate_by_weather_pct": {
+    "Cloudy": 45.63,
+    "Fog": 49.08,
+    "Sandstorms": 23.81,
+    "Stormy": 21.54,
+    "Sunny": 11.59,
+    "Windy": 21.7
+  },
+  "late_rate_by_city_pct": {
+    "Metropolitian": 31.44,
+    "Semi-Urban": 100.0,
+    "Urban": 17.86
+  },
+  "drift_summary": {
+    "missing_rate_pct": 9.72,
+    "missing_status": "Waspada",
+    "unseen_values": {
+      "Vehicle_condition": {
+        "3": 127
+      },
+      "Type_of_vehicle": {
+        "bicycle": 23
+      }
+    },
+    "numeric_table": [
+      {
+        "Fitur": "Delivery_person_Age",
+        "Mean Latih": 29.61,
+        "Mean Baru": 29.558,
+        "Selisih Mean": -0.052,
+        "Pergeseran (SD)": 0.009,
+        "Std Baru": 5.747,
+        "Nilai Baru / Drift Skema": "-",
+        "Status": "Aman"
+      },
+      {
+        "Fitur": "Delivery_person_Ratings",
+        "Mean Latih": 4.633,
+        "Mean Baru": 4.63,
+        "Selisih Mean": -0.003,
+        "Pergeseran (SD)": 0.01,
+        "Std Baru": 0.33,
+        "Nilai Baru / Drift Skema": "-",
+        "Status": "Aman"
+      },
+      {
+        "Fitur": "multiple_deliveries",
+        "Mean Latih": 0.748,
+        "Mean Baru": 0.756,
+        "Selisih Mean": 0.008,
+        "Pergeseran (SD)": 0.014,
+        "Std Baru": 0.575,
+        "Nilai Baru / Drift Skema": "-",
+        "Status": "Aman"
+      },
+      {
+        "Fitur": "Vehicle_condition",
+        "Mean Latih": 0.996,
+        "Mean Baru": 0.999,
+        "Selisih Mean": 0.003,
+        "Pergeseran (SD)": 0.003,
+        "Std Baru": 0.819,
+        "Nilai Baru / Drift Skema": "{\"3\": 127}",
+        "Status": "Perlu Tindakan"
+      }
+    ],
+    "categorical_table": [
+      {
+        "Fitur": "Weatherconditions",
+        "TVD": 0.0213,
+        "Pergeseran Maks (%)": 1.3,
+        "Kategori Baru": "-",
+        "Status": "Aman"
+      },
+      {
+        "Fitur": "Road_traffic_density",
+        "TVD": 0.0043,
+        "Pergeseran Maks (%)": 0.43,
+        "Kategori Baru": "-",
+        "Status": "Aman"
+      },
+      {
+        "Fitur": "Type_of_order",
+        "TVD": 0.012,
+        "Pergeseran Maks (%)": 0.7,
+        "Kategori Baru": "-",
+        "Status": "Aman"
+      },
+      {
+        "Fitur": "Type_of_vehicle",
+        "TVD": 0.0027,
+        "Pergeseran Maks (%)": 0.27,
+        "Kategori Baru": "{\"bicycle\": 23}",
+        "Status": "Perlu Tindakan"
+      },
+      {
+        "Fitur": "Festival",
+        "TVD": 0.0011,
+        "Pergeseran Maks (%)": 0.11,
+        "Kategori Baru": "-",
+        "Status": "Aman"
+      },
+      {
+        "Fitur": "City",
+        "TVD": 0.0022,
+        "Pergeseran Maks (%)": 0.22,
+        "Kategori Baru": "-",
+        "Status": "Aman"
+      }
+    ]
+  },
+  "rejected_sample_count": 1108
+}

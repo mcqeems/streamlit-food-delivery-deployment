@@ -1,0 +1,202 @@
+{
+  "dataset_rows": 41368,
+  "train_rows": 33094,
+  "test_rows": 8274,
+  "positive_label": "Terlambat",
+  "negative_label": "Tepat Waktu",
+  "split_scheme": "80:20 Stratified (random_state=42)",
+  "deployed_model_name": "Decision Tree (depth=10)",
+  "selection_reason": "Decision Tree (depth=10) dipilih sebagai model utama karena unggul 0.46 poin persen pada F1-Score dibanding Random Forest (83.88% vs. 83.42%) sekaligus mempertahankan interpretabilitas white-box sesuai rancangan Tugas 12.",
+  "models": [
+    {
+      "name": "Decision Tree (depth=10)",
+      "accuracy": 0.9055,
+      "precision": 0.8772,
+      "recall": 0.8037,
+      "f1_score": 0.8388,
+      "roc_auc": 0.9672,
+      "tp": 2035,
+      "tn": 5457,
+      "fp": 285,
+      "fn": 497
+    },
+    {
+      "name": "Random Forest",
+      "accuracy": 0.906,
+      "precision": 0.906,
+      "recall": 0.7729,
+      "f1_score": 0.8342,
+      "roc_auc": 0.9696,
+      "tp": 1957,
+      "tn": 5539,
+      "fp": 203,
+      "fn": 575
+    },
+    {
+      "name": "Logistic Regression",
+      "accuracy": 0.8695,
+      "precision": 0.8224,
+      "recall": 0.7314,
+      "f1_score": 0.7742,
+      "roc_auc": 0.9315,
+      "tp": 1852,
+      "tn": 5342,
+      "fp": 400,
+      "fn": 680
+    }
+  ],
+  "dt_depth_search": [
+    {
+      "name": "Decision Tree (depth=10)",
+      "accuracy": 0.9055,
+      "precision": 0.8772,
+      "recall": 0.8037,
+      "f1_score": 0.8388,
+      "roc_auc": 0.9672,
+      "tp": 2035,
+      "tn": 5457,
+      "fp": 285,
+      "fn": 497
+    },
+    {
+      "name": "Decision Tree (depth=12)",
+      "accuracy": 0.9056,
+      "precision": 0.9007,
+      "recall": 0.7773,
+      "f1_score": 0.8344,
+      "roc_auc": 0.9691,
+      "tp": 1968,
+      "tn": 5525,
+      "fp": 217,
+      "fn": 564
+    },
+    {
+      "name": "Decision Tree (depth=8)",
+      "accuracy": 0.8965,
+      "precision": 0.9088,
+      "recall": 0.7358,
+      "f1_score": 0.8132,
+      "roc_auc": 0.9604,
+      "tp": 1863,
+      "tn": 5555,
+      "fp": 187,
+      "fn": 669
+    }
+  ],
+  "deployed_metrics": {
+    "name": "Decision Tree (depth=10)",
+    "accuracy": 0.9055,
+    "precision": 0.8772,
+    "recall": 0.8037,
+    "f1_score": 0.8388,
+    "roc_auc": 0.9672,
+    "tp": 2035,
+    "tn": 5457,
+    "fp": 285,
+    "fn": 497
+  },
+  "feature_importances": [
+    {
+      "feature": "Delivery_person_Ratings",
+      "importance": 0.3697,
+      "importance_pct": 36.97
+    },
+    {
+      "feature": "Road_traffic_density",
+      "importance": 0.2449,
+      "importance_pct": 24.49
+    },
+    {
+      "feature": "Weatherconditions",
+      "importance": 0.13,
+      "importance_pct": 13.0
+    },
+    {
+      "feature": "multiple_deliveries",
+      "importance": 0.0994,
+      "importance_pct": 9.94
+    },
+    {
+      "feature": "Vehicle_condition",
+      "importance": 0.082,
+      "importance_pct": 8.2
+    },
+    {
+      "feature": "Delivery_person_Age",
+      "importance": 0.0608,
+      "importance_pct": 6.08
+    },
+    {
+      "feature": "Festival",
+      "importance": 0.0102,
+      "importance_pct": 1.02
+    },
+    {
+      "feature": "City",
+      "importance": 0.0016,
+      "importance_pct": 0.16
+    },
+    {
+      "feature": "Type_of_order",
+      "importance": 0.0014,
+      "importance_pct": 0.14
+    },
+    {
+      "feature": "Type_of_vehicle",
+      "importance": 0.0,
+      "importance_pct": 0.0
+    }
+  ],
+  "dt_feature_importances": [
+    {
+      "feature": "Delivery_person_Ratings",
+      "importance": 0.3697,
+      "importance_pct": 36.97
+    },
+    {
+      "feature": "Road_traffic_density",
+      "importance": 0.2449,
+      "importance_pct": 24.49
+    },
+    {
+      "feature": "Weatherconditions",
+      "importance": 0.13,
+      "importance_pct": 13.0
+    },
+    {
+      "feature": "multiple_deliveries",
+      "importance": 0.0994,
+      "importance_pct": 9.94
+    },
+    {
+      "feature": "Vehicle_condition",
+      "importance": 0.082,
+      "importance_pct": 8.2
+    },
+    {
+      "feature": "Delivery_person_Age",
+      "importance": 0.0608,
+      "importance_pct": 6.08
+    },
+    {
+      "feature": "Festival",
+      "importance": 0.0102,
+      "importance_pct": 1.02
+    },
+    {
+      "feature": "City",
+      "importance": 0.0016,
+      "importance_pct": 0.16
+    },
+    {
+      "feature": "Type_of_order",
+      "importance": 0.0014,
+      "importance_pct": 0.14
+    },
+    {
+      "feature": "Type_of_vehicle",
+      "importance": 0.0,
+      "importance_pct": 0.0
+    }
+  ]
+}
